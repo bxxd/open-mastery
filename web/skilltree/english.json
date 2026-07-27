@@ -612,6 +612,16 @@
    "context": "-able and -ible both say 'can be'; the base picks the vowel. A word that stands alone usually takes -able (accept-able, remark-able); a bound Latin stem takes -ible (poss-ible, vis-ible, respons-ible). The family is the tiebreak: responsible -> responsibility, never responsability. The most misspelled suffix pair in English — regular once it's a morpheme decision instead of a sound decision."
   },
   {
+   "id": "sp.morph.assimilation",
+   "name": "assimilation",
+   "region": "morphology",
+   "prereqs": [
+    "sp.morph.prefixes_2",
+    "sp.rule.doubling"
+   ],
+   "context": "The prefixes that change SHAPE to match what they hit, while the meaning stays put: in+possible -> impossible, in+legal -> illegal, in+regular -> irregular, in+mortal -> immortal; ad+tract -> attract, ad+sign -> assign; con+lect -> collect, con+rupt -> corrupt; sub+port -> support; dis+ficult -> difficult. The letter assimilates to the one after it because that is easier to say — the seam is still there, and the doubled letter IS the seam. This is the second reason English doubles a letter, and it only teaches if it is contrasted with the first: hopping doubles to protect a short vowel (a sound rule, one syllable, one vowel, one consonant), attract doubles because two pieces met and neither gave up its letter (a morpheme rule, no sound involved). Same picture on the page, different cause underneath, and the learner must say which one he is looking at. Answers \"why the double letter\" for most of the Latinate vocabulary, and turns a spelling people memorize into one they can derive."
+  },
+  {
    "id": "sp.morph.compounds",
    "name": "compounds",
    "region": "morphology",
@@ -650,7 +660,7 @@
    "prereqs": [
     "sp.syll.division"
    ],
-   "context": "Prefixes are fixed-spelling units glued to a base: un-, re-, pre-, dis-, mis-. Spelling by assembly, not memory — morphology as algebra."
+   "context": "The positional prefixes — fixed-spelling units glued to a base, each one naming a place or a time: re- (back), pre- (before), in- (into), con- (together), sub- (under), inter- (between), trans- (across), circum- and peri- (around). Spelling by assembly, not memory — morphology as algebra. re+turn, pre+dict, con+struct, sub+marine: the piece keeps its spelling on every base it ever lands on. The negatives and reversers (un-, dis-, mis-, non-, de-, ex-) are the second set, and the ones that change shape at the seam are the third."
   },
   {
    "id": "sp.morph.prefixes_2",
@@ -659,7 +669,7 @@
    "prereqs": [
     "sp.morph.prefixes"
    ],
-   "context": "Second prefix set with meanings: sub- (under), inter- (between), trans- (across), non- (not), over-, under-. Prefix meanings are stable cargo — sub+marine, inter+state, trans+port."
+   "context": "The negatives and reversers, every one of them fixed in shape: un- (not), dis- (apart, not), mis- (wrongly), non- (not), de- (down, away, undo), ex- (out). Higher frequency than the positional set and where the errors actually are — and they are SEAM errors, not sound errors: dis+appoint keeps one s and two p's, mis+spell keeps both s's, un+necessary keeps both n's. Nothing is dropped at a seam and nothing is added. de- carries two jobs at once and the learner should meet both: deport is away, deposit is down, defrost is undo."
   },
   {
    "id": "sp.morph.roots_greek",

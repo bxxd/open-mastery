@@ -1,0 +1,27 @@
+id: sp.morph.assimilation
+prereqs:
+  - sp.morph.prefixes_2
+  - sp.rule.doubling
+bloom: analyze
+assess:
+  - build
+  - explain
+typical_grade: 5
+context: >
+  The prefixes that change SHAPE to match what they hit, while
+  the meaning stays put: in+possible -> impossible, in+legal ->
+  illegal, in+regular -> irregular, in+mortal -> immortal;
+  ad+tract -> attract, ad+sign -> assign; con+lect -> collect,
+  con+rupt -> corrupt; sub+port -> support; dis+ficult ->
+  difficult. The letter assimilates to the one after it because
+  that is easier to say — the seam is still there, and the
+  doubled letter IS the seam. This is the second reason English
+  doubles a letter, and it only teaches if it is contrasted
+  with the first: hopping doubles to protect a short vowel (a
+  sound rule, one syllable, one vowel, one consonant), attract
+  doubles because two pieces met and neither gave up its letter
+  (a morpheme rule, no sound involved). Same picture on the
+  page, different cause underneath, and the learner must say
+  which one he is looking at. Answers "why the double letter"
+  for most of the Latinate vocabulary, and turns a spelling
+  people memorize into one they can derive.
