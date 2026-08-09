@@ -1,0 +1,15 @@
+id: jk.phrase.feelings
+prereqs:
+  - jk.phrase.answers
+bloom: apply
+assess:
+  - say
+  - build
+  - use
+typical_grade: 3
+context: >
+  Reactions — say the feeling the second you feel it: すごい (awesome!),
+  たのしい (fun!), こわい (scary!), ねむい (sleepy), つよい (strong), よわい
+  (weak), うるさい (too loud!), おもしろい (funny), やばい (whoa). The
+  i-adjective shape hides in plain sight; naming feelings is the fastest
+  route to unprompted use.

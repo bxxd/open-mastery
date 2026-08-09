@@ -1,0 +1,15 @@
+id: jk.phrase.play
+prereqs:
+  - jk.kana.t_row
+bloom: apply
+assess:
+  - say
+  - build
+  - use
+typical_grade: 2
+context: >
+  Battle cries for playing with a sibling — the phrases that make Japanese
+  fun to FIRE at someone: いくよ (here I come), まって (wait!), やった (I did
+  it!), できた (done!), だめ (no way), はやく (hurry up!), もういっかい (one
+  more time!), かった (I won!), まけた (I lost), ずるい (no fair!). The small
+  っ beat lives naturally in half of them.

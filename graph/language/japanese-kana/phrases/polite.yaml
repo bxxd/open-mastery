@@ -1,0 +1,16 @@
+id: jk.phrase.polite
+prereqs:
+  - jk.phrase.feelings
+bloom: apply
+assess:
+  - say
+  - build
+  - use
+typical_grade: 3
+context: >
+  Magic words — the ones that get you things: ください (please give me),
+  おねがい (pretty please), ごめんなさい (a real apology), だいじょうぶ (it's
+  okay / you okay?), どうも (quick thanks), すみません (excuse me),
+  どういたしまして (you're welcome — the comeback to ありがとう). Includes the
+  longest builds in the strand; politeness pairs with greetings to close
+  real exchanges.

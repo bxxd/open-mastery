@@ -1,0 +1,14 @@
+id: jk.phrase.answers
+prereqs:
+  - jk.phrase.greetings
+bloom: apply
+assess:
+  - say
+  - build
+  - use
+typical_grade: 2
+context: >
+  The comeback kit — an answer for everything: はい, いいえ, いいよ (sure),
+  いやだ (no way!), なに (what?!), どこ (where?), だれ (who?), わかった (got
+  it), わからない (I don't get it), しらない (dunno). Question words and
+  answers pair up, which is what a conversation is made of.

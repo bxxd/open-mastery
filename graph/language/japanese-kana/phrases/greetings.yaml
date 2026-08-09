@@ -1,0 +1,14 @@
+id: jk.phrase.greetings
+prereqs:
+  - jk.kana.h_row
+bloom: apply
+assess:
+  - say
+  - build
+  - use
+typical_grade: 2
+context: >
+  Greetings said out loud, at the right moment: こんにちは, おはよう, こんばんは,
+  ありがとう, さようなら, おやすみ, またあした. Immediately usable with family —
+  the words that make the learning social. Carries the は-read-as-wa
+  spelling fossil in こんにちは / こんばんは.

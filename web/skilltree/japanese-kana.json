@@ -186,6 +186,60 @@
    ]
   },
   {
+   "id": "jk.phrase.answers",
+   "name": "answers",
+   "region": "phrases",
+   "prereqs": [
+    "jk.phrase.greetings"
+   ],
+   "context": "The comeback kit — an answer for everything: はい, いいえ, いいよ (sure), いやだ (no way!), なに (what?!), どこ (where?), だれ (who?), わかった (got it), わからない (I don't get it), しらない (dunno). Question words and answers pair up, which is what a conversation is made of."
+  },
+  {
+   "id": "jk.phrase.feelings",
+   "name": "feelings",
+   "region": "phrases",
+   "prereqs": [
+    "jk.phrase.answers"
+   ],
+   "context": "Reactions — say the feeling the second you feel it: すごい (awesome!), たのしい (fun!), こわい (scary!), ねむい (sleepy), つよい (strong), よわい (weak), うるさい (too loud!), おもしろい (funny), やばい (whoa). The i-adjective shape hides in plain sight; naming feelings is the fastest route to unprompted use."
+  },
+  {
+   "id": "jk.phrase.greetings",
+   "name": "greetings",
+   "region": "phrases",
+   "prereqs": [
+    "jk.kana.h_row"
+   ],
+   "context": "Greetings said out loud, at the right moment: こんにちは, おはよう, こんばんは, ありがとう, さようなら, おやすみ, またあした. Immediately usable with family — the words that make the learning social. Carries the は-read-as-wa spelling fossil in こんにちは / こんばんは."
+  },
+  {
+   "id": "jk.phrase.play",
+   "name": "play",
+   "region": "phrases",
+   "prereqs": [
+    "jk.kana.t_row"
+   ],
+   "context": "Battle cries for playing with a sibling — the phrases that make Japanese fun to FIRE at someone: いくよ (here I come), まって (wait!), やった (I did it!), できた (done!), だめ (no way), はやく (hurry up!), もういっかい (one more time!), かった (I won!), まけた (I lost), ずるい (no fair!). The small っ beat lives naturally in half of them."
+  },
+  {
+   "id": "jk.phrase.polite",
+   "name": "polite",
+   "region": "phrases",
+   "prereqs": [
+    "jk.phrase.feelings"
+   ],
+   "context": "Magic words — the ones that get you things: ください (please give me), おねがい (pretty please), ごめんなさい (a real apology), だいじょうぶ (it's okay / you okay?), どうも (quick thanks), すみません (excuse me), どういたしまして (you're welcome — the comeback to ありがとう). Includes the longest builds in the strand; politeness pairs with greetings to close real exchanges."
+  },
+  {
+   "id": "jk.phrase.table",
+   "name": "table",
+   "region": "phrases",
+   "prereqs": [
+    "jk.kana.n_row"
+   ],
+   "context": "Dinner-table Japanese the whole family catches: いただきます (before the first bite), ごちそうさま (plate cleared), おいしい (yummy!), おなかすいた (I'm hungry), もっと (more!), どうぞ (here you go), ちょうだい (gimme). Learning leaks into dinner — said, not just read."
+  },
+  {
    "id": "jk.kana.h_row",
    "name": "h row",
    "region": "gojuon",
@@ -436,15 +490,6 @@
     "jk.kana.t_row"
    ],
    "context": "Food words: すし, たこ, おちゃ (tea), ごはん (rice) — plus the sokuon workout きって/きっぷ. Menus become readable; learning leaks into dinner."
-  },
-  {
-   "id": "jk.vocab.greetings",
-   "name": "greetings",
-   "region": "vocab",
-   "prereqs": [
-    "jk.kana.h_row"
-   ],
-   "context": "Greetings: こんにちは, おはよう, ありがとう, さようなら. Immediately usable out loud with family — the words that make the learning social."
   },
   {
    "id": "jk.vocab.katakana_words",

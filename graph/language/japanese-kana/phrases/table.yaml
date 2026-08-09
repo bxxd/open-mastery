@@ -1,0 +1,14 @@
+id: jk.phrase.table
+prereqs:
+  - jk.kana.n_row
+bloom: apply
+assess:
+  - say
+  - build
+  - use
+typical_grade: 2
+context: >
+  Dinner-table Japanese the whole family catches: いただきます (before the
+  first bite), ごちそうさま (plate cleared), おいしい (yummy!), おなかすいた
+  (I'm hungry), もっと (more!), どうぞ (here you go), ちょうだい (gimme).
+  Learning leaks into dinner — said, not just read.
